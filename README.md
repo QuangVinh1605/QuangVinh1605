@@ -1,333 +1,181 @@
-<!-- ========================= HERO ========================= -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+  <img width="100%" alt="Nguyễn Quang Vinh — Java backend developer focused on distributed systems. A request flows through a gateway, service, event and data pipeline." src="./assets/hero-light.svg">
+</picture>
 
 <div align="center">
 
-# 👋 Hey, I'm **Nguyễn Quang Vinh**
+<h1>Nguyễn Quang Vinh</h1>
 
-### ☕ Java Backend Developer in Progress
+### Java backend developer focused on distributed systems
 
-**Building backend systems · Exploring Microservices · Learning Cloud**
+I learn backend engineering by building complete systems: clear boundaries,
+reliable events, explicit failure handling, and tests against real infrastructure.
 
-<br>
+`Java` · `Spring Boot` · `Kafka` · `PostgreSQL` · `Redis` · `Docker`
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/)
-[![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)](https://www.java.com/)
-[![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge\&logo=springboot\&logoColor=white)](https://spring.io/)
-[![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)](https://www.docker.com/)
-[![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge\&logo=amazonaws\&logoColor=white)](https://aws.amazon.com/)
-
-<br>
-
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=flat-square&color=blueviolet" alt="Profile views"/>
+[Explore my work](#03--selected-systems) · [See what I am building](#02--active-system) · [Connect](#06--connect)
 
 </div>
 
 ---
 
-## 🧑‍💻 About Me
-
-```java
-public class QuangVinh {
-
-    String role = "Java Backend Developer in Progress";
-    String focus = "Backend Engineering";
-
-    String[] currentlyLearning = {
-        "Spring Boot",
-        "Microservices",
-        "Distributed Systems",
-        "Docker",
-        "AWS"
-    };
-
-    String[] interestedIn = {
-        "Backend Architecture",
-        "Cloud Computing",
-        "DevOps",
-        "System Design"
-    };
-
-    String mindset = "Learn → Build → Break → Debug → Improve";
-}
-```
-
-🎓 **PTIT x Rikkei Education**
-
-☕ Focused on **Java Backend Development**
-
-🌱 Currently learning **Microservices & Distributed Systems**
-
-🐧 Working with **Linux / Ubuntu**
-
-🐳 Exploring **Docker & DevOps**
-
-☁️ Interested in **AWS & Cloud Architecture**
-
-🤖 Using AI as a development tool to learn and build faster
-
----
-
-# ⚡ Tech Stack
-
-### ☕ Backend
-
-<p>
-<img src="https://skillicons.dev/icons?i=java,spring,hibernate,gradle" />
-</p>
-
-`Java` `Spring Boot` `Spring Security` `JPA` `Hibernate` `Gradle` `REST API` `JWT`
-
-### 🗄️ Database & Cache
-
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,postgres,redis" />
-</p>
-
-`MySQL` `PostgreSQL` `Redis`
-
-### 📨 Distributed Systems
-
-<p>
-<img src="https://skillicons.dev/icons?i=kafka" />
-</p>
-
-`Kafka` `Eureka` `API Gateway` `OpenFeign` `Resilience4j`
-
-`Caching` `Circuit Breaker` `Retry` `Timeout` `Fallback` `Saga`
-
-### 🐳 DevOps & Cloud
-
-<p>
-<img src="https://skillicons.dev/icons?i=linux,docker,git,github,aws" />
-</p>
-
-`Linux` `Docker` `Docker Compose` `Git` `GitHub` `AWS`
-
-### 🌐 Frontend
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite" />
-</p>
-
-`HTML` `CSS` `JavaScript` `TypeScript` `React` `Vite`
-
----
-
-# 🚀 Featured Projects
-
-<div align="center">
-
-## 🅿️ SmartPark
-
-### Smart Parking Management System
-
-</div>
-
-> A full-stack parking management project focusing on backend architecture, payment, caching, messaging and analytics.
+## 01 / System profile
 
 ```text
-┌─────────────────────────────────────────────────────┐
-│                    SMARTPARK                        │
-├─────────────────────────────────────────────────────┤
-│                                                     │
-│   React Frontend                                    │
-│        │                                            │
-│        ▼                                            │
-│   Spring Boot Backend                               │
-│        │                                            │
-│   ┌────┼────────┬─────────┐                         │
-│   ▼    ▼        ▼         ▼                         │
-│ MySQL Redis   Kafka     PayOS                       │
-│                         │                           │
-│                         ▼                           │
-│                  Payment Processing                 │
-│                                                     │
-└─────────────────────────────────────────────────────┘
+$ whoami
+  Nguyễn Quang Vinh — Java Backend Developer in Progress
+
+$ mission
+  Turn backend concepts into systems I can run, test, break, and improve.
+
+$ current_focus
+  Microservices · Event-driven architecture · Security · System reliability
+
+$ operating_principle
+  Learn → Build → Break → Debug → Understand → Improve
 ```
 
-### Built With
+I am studying at **PTIT × Rikkei Education** and building my foundation in Java
+backend engineering. I care about more than making the happy path work: service
+ownership, idempotency, degraded dependencies, traceable failures, and honest
+documentation are part of the product too.
 
-`Java` `Spring Boot` `React` `MySQL` `Redis` `Kafka` `Docker` `PayOS`
-
-### Highlights
-
-* 🔐 JWT Authentication & Authorization
-* 🅿️ Parking & Booking Management
-* 💳 QR Payment with PayOS
-* ⚡ Redis Caching
-* 📨 Kafka Event Processing
-* 📧 Email Notifications
-* 📊 Analytics Dashboard
-* 🤖 AI-powered features
-
----
-
-<div align="center">
-
-## 🤖 Java AI Tutor
-
-### AI Assistant for Java Developers
-
-</div>
-
-A learning project combining **Java Backend + AI + Vector Search**.
-
-```text
-User
- │
- ▼
-Spring Boot
- │
- ▼
-Spring AI
- │
- ├── AI Model
- │
- └── Vector Search
-       │
-       ▼
-   PostgreSQL
-   + pgvector
-```
-
-### Stack
-
-`Java` `Spring Boot` `Spring AI` `OpenRouter` `PostgreSQL` `pgvector`
-
----
-
-# 🧠 What I'm Learning
-
-<div align="center">
-
-### Backend
-
-`Java` → `Spring Boot` → `Security` → `JPA` → `Microservices`
-
-### Distributed Systems
-
-`Redis` → `Kafka` → `Resilience4j` → `Saga` → `Distributed Transactions`
-
-### Infrastructure
-
-`Linux` → `Docker` → `CI/CD` → `AWS` → `Cloud Architecture`
-
-</div>
-
----
-
-# 🗺️ My Roadmap
-
-```text
-                    MY JOURNEY
-                         │
-                         ▼
-              ┌─────────────────────┐
-              │     JAVA BACKEND    │
-              │       2026          │
-              └──────────┬──────────┘
-                         │
-                         ▼
-              ┌─────────────────────┐
-              │    MICROSERVICES    │
-              │      + KAFKA        │
-              │      + REDIS        │
-              └──────────┬──────────┘
-                         │
-                         ▼
-              ┌─────────────────────┐
-              │     DEVOPS / CLOUD  │
-              │       AWS           │
-              └──────────┬──────────┘
-                         │
-                         ▼
-              ┌─────────────────────┐
-              │  CLOUD / SOLUTION   │
-              │     ARCHITECTURE    │
-              └─────────────────────┘
-```
-
----
-
-# 🌍 Languages
-
-|     Language    |   Level   |
-| :-------------: | :-------: |
-| 🇻🇳 Vietnamese |   Native  |
-|   🇬🇧 English  | IELTS 6.5 |
-|   🇨🇳 Chinese  |   HSK 4   |
-|   🇫🇷 French   | Exploring |
-
----
-
-# 📊 GitHub
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br><br>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-# 🎯 2026 Focus
-
-```text
-☕ Strengthen Java & Spring Boot
-        ↓
-🏗️ Build real backend projects
-        ↓
-🌐 Understand Microservices
-        ↓
-📨 Learn Kafka & Distributed Systems
-        ↓
-🐳 Improve Docker & Linux
-        ↓
-☁️ Start AWS
-        ↓
-🚀 Become a Job-Ready Backend Developer
-```
-
----
-
-# 💭 Philosophy
-
-<div align="center">
-
-### 「Don't just learn the technology. Build something with it.」
-
+<details>
+<summary><b>Đọc phần giới thiệu ngắn bằng tiếng Việt</b></summary>
 <br>
 
-**Learn → Build → Break → Debug → Understand → Improve**
+Mình là **Nguyễn Quang Vinh**, đang theo đuổi hướng **Java Backend**. Mình học bằng
+cách xây dựng hệ thống hoàn chỉnh, chạy với hạ tầng thật, chủ động kiểm thử các
+tình huống lỗi và ghi rõ phần nào đã — hoặc chưa — được triển khai.
 
-</div>
+Hiện tại mình tập trung vào Spring Boot, microservices, Kafka, bảo mật và thiết kế
+hệ thống phân tán có khả năng phục hồi.
+
+</details>
 
 ---
 
-# 📫 Connect With Me
+## 02 / Active system
 
-<div align="center">
+### [SpeakMate AI](https://github.com/QuangVinh1605/VinhNguyen_SpeakMAteAI) — an AI-assisted English speaking platform
 
-<a href="https://github.com/YOUR_USERNAME">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+A Spring Boot microservice monorepo where language-learning workflows meet
+distributed-systems engineering.
 
-<a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+<p align="center">
+  <img width="100%" alt="SpeakMate AI architecture. Requests pass through an API Gateway to six domain services. Kafka carries events to an analytics read model, while PostgreSQL, Redis and MinIO provide owned data, cache and private audio storage." src="./assets/speakmate-architecture.svg">
+</p>
 
-</div>
+**What is inside**
 
+- API Gateway and six bounded services: User, Speaking, Vocabulary, Evaluation,
+  Learning, and Analytics.
+- Database-per-service ownership with independent Flyway migrations.
+- At-least-once Kafka delivery, transactional outbox/inbox foundations,
+  idempotency, retry, and dead-letter handling.
+- RSA-signed JWTs, rotating refresh sessions, auth throttling, and audit records.
+- Private MinIO audio, asynchronous speech-to-text jobs, and a Kafka-fed analytics
+  read model.
+- Integration and smoke tests that exercise real PostgreSQL, Kafka, Redis, and
+  MinIO infrastructure.
+
+[Open the repository →](https://github.com/QuangVinh1605/VinhNguyen_SpeakMAteAI)
+
+<details>
+<summary><b>Architecture in plain text</b></summary>
 <br>
 
+1. The API Gateway routes requests and propagates correlation IDs.
+2. Each domain service owns its data and migrations; no service reaches into
+   another service's database.
+3. Durable domain facts travel through Kafka. Consumers are designed for
+   duplicate delivery rather than assuming exactly-once behavior.
+4. Analytics builds query-friendly projections without becoming a command
+   authority.
+5. Redis supports bounded cache and throttling; MinIO keeps audio objects private.
+
+</details>
+
+---
+
+## 03 / Selected systems
+
+| System | What I explored | Core stack |
+| --- | --- | --- |
+| **[SpeakMate AI](https://github.com/QuangVinh1605/VinhNguyen_SpeakMAteAI)** | Domain boundaries, async AI/STT workflows, reliable events, security, analytics projections | Java · Spring Boot · Kafka · PostgreSQL · Redis · MinIO |
+| **[RikkeiBank API](https://github.com/QuangVinh1605/IT214-SS18-CAU5)** | Banking microservices, centralized configuration, discovery, gateway routing, role-aware APIs, transfer Saga | Spring Cloud · Eureka · JWT · Gradle · Docker |
+| **[StoreX Smart Notification](https://github.com/QuangVinh1605/IT214-SS11-CAU5)** | Resilient inter-service calls and event delivery under timeout, retry, fallback, idempotency, and DLQ scenarios | Spring Boot · WebFlux · Kafka |
+| **[Kafka Order Tracking](https://github.com/QuangVinh1605/IT214-SS10-CAU5)** | Key-based partitioning, strict per-order event ordering, and infrastructure-backed integration tests | Java · Spring Boot · Kafka |
+
+---
+
+## 04 / Engineering fingerprints
+
+| I care about | How it appears in my work |
+| --- | --- |
+| **Clear ownership** | Each service owns its domain, database, migrations, and contracts. |
+| **Reliable events** | Outbox/inbox, idempotent consumers, retry policies, and dead-letter paths. |
+| **Explicit failure** | Timeouts, fallback behavior, health checks, and errors that do not pretend success. |
+| **Security by design** | Short-lived JWTs, refresh rotation, password hashing, throttling, and least exposure. |
+| **Evidence over claims** | Integration tests, smoke scripts, implementation status, and reproducible local setup. |
+
+---
+
+## 05 / Working set
+
+```text
+BUILD        Java 17+ · Spring Boot · Spring Security · JPA/Hibernate · Gradle
+CONNECT      REST · Kafka · Spring Cloud Gateway · OpenFeign
+STORE        PostgreSQL · MySQL · Redis · MinIO
+OPERATE      Docker · Docker Compose · Linux · Git · GitHub
+FRONTEND     TypeScript · React · Vite · HTML/CSS
+LEARNING     AWS · Observability · Distributed transactions · System design
+```
+
+### Build path
+
+`2024` C/C++ foundations
+→ `2025` Web and TypeScript
+→ `2026` Java, Spring, and distributed systems
+→ `NEXT` Cloud architecture
+
+### Now → next → later
+
+`NOW` complete real backend workflows and their failure paths
+→ `NEXT` add production-grade observability and containerized services
+→ `LATER` deploy, measure, and harden them in the cloud
+
+<details>
+<summary><b>Human languages</b></summary>
+<br>
+
+- Vietnamese — native
+- English — IELTS 6.5
+- Chinese — HSK 4
+- French — exploring
+
+</details>
+
+---
+
+## 06 / Connect
+
+The best way to reach me right now is through GitHub:
+
+- **Profile:** [github.com/QuangVinh1605](https://github.com/QuangVinh1605)
+- **Current build:** [SpeakMate AI](https://github.com/QuangVinh1605/VinhNguyen_SpeakMAteAI)
+
+If one of my projects is useful, open an issue, start a discussion, or leave a
+star — I would be happy to hear what you think.
+
+---
+
 <div align="center">
 
-### ☕ `Building backend systems, one bug at a time.`
+<sub><code>request → boundary → event → outcome</code></sub>
+
+**Building backend systems one honest failure at a time.**
 
 </div>

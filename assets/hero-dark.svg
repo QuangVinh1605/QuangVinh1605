@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-labelledby="title desc">
+  <title id="title">Nguyễn Quang Vinh — Backend Control Room</title>
+  <desc id="desc">A dark systems-lab dashboard showing a request moving through gateway, service, event, and data layers.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07111d"/>
+      <stop offset="0.55" stop-color="#0a1723"/>
+      <stop offset="1" stop-color="#07131a"/>
+    </linearGradient>
+    <linearGradient id="rail" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#43d9bd" stop-opacity="0.2"/>
+      <stop offset="0.22" stop-color="#43d9bd"/>
+      <stop offset="0.78" stop-color="#7dd3fc"/>
+      <stop offset="1" stop-color="#7dd3fc" stop-opacity="0.22"/>
+    </linearGradient>
+    <radialGradient id="aura" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0.13"/>
+      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#93c5fd" stroke-opacity="0.055"/>
+    </pattern>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="360" rx="24" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="358" rx="23" fill="none" stroke="#9bd7d0" stroke-opacity="0.15"/>
+  <rect width="1200" height="360" rx="24" fill="url(#grid)"/>
+  <ellipse cx="912" cy="174" rx="312" ry="238" fill="url(#aura)"/>
+  <path d="M0 298L168 130 348 310 535 123 722 310 905 128 1088 311 1200 199V360H0Z" fill="#0d2430" opacity="0.22"/>
+
+  <!-- lab header -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
+    <path d="M64 53h20M64 53v20" fill="none" stroke="#43d9bd" stroke-width="2"/>
+    <text x="96" y="61" fill="#7ce7d4" font-size="12" font-weight="700" letter-spacing="2.1">VINH SYSTEMS LAB</text>
+    <text x="96" y="79" fill="#668493" font-size="10" letter-spacing="1.55">BACKEND CONTROL ROOM / 01</text>
+    <g transform="translate(1054 46)">
+      <rect width="82" height="28" rx="14" fill="#0d2a29" stroke="#2dd4bf" stroke-opacity="0.34"/>
+      <circle cx="17" cy="14" r="4" fill="#45e6a8" filter="url(#glow)"/>
+      <text x="29" y="18" fill="#9df5dc" font-size="9" font-weight="700" letter-spacing="1.4">ONLINE</text>
+    </g>
+  </g>
+
+  <!-- identity -->
+  <g font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+    <text x="64" y="154" fill="#f2fbff" font-size="46" font-weight="800" letter-spacing="-1.7">NGUYỄN QUANG VINH</text>
+    <rect x="64" y="176" width="40" height="3" rx="1.5" fill="#43d9bd"/>
+    <rect x="110" y="176" width="12" height="3" rx="1.5" fill="#7dd3fc" opacity="0.7"/>
+    <text x="64" y="213" fill="#9ec3cf" font-size="15" font-weight="600" letter-spacing="2.15">JAVA BACKEND · DISTRIBUTED SYSTEMS</text>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
+    <text x="64" y="255" fill="#5f7d8b" font-size="11" letter-spacing="0.8">DESIGN FOR FAILURE</text>
+    <text x="202" y="255" fill="#2f5962" font-size="11">/</text>
+    <text x="220" y="255" fill="#5f7d8b" font-size="11" letter-spacing="0.8">BUILD FOR SCALE</text>
+    <path d="M64 278H570" stroke="#24404b"/>
+    <text x="64" y="305" fill="#466572" font-size="10" letter-spacing="1.1">RELIABLE APIS</text>
+    <text x="201" y="305" fill="#466572" font-size="10" letter-spacing="1.1">EVENT-DRIVEN</text>
+    <text x="353" y="305" fill="#466572" font-size="10" letter-spacing="1.1">OBSERVABLE</text>
+    <circle cx="184" cy="301" r="2" fill="#43d9bd"/>
+    <circle cx="336" cy="301" r="2" fill="#43d9bd"/>
+  </g>
+
+  <!-- system flow -->
+  <g transform="translate(624 90)">
+    <rect width="512" height="186" rx="18" fill="#09131d" fill-opacity="0.8" stroke="#7dd3fc" stroke-opacity="0.16"/>
+    <path d="M18 0h78M0 18v52M494 0h-78M512 18v52M18 186h78M0 168v-24M494 186h-78M512 168v-24" fill="none" stroke="#43d9bd" stroke-opacity="0.32"/>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
+      <text x="22" y="29" fill="#547782" font-size="9" letter-spacing="1.4">TRACE / 7F.2A.91</text>
+      <text x="431" y="29" fill="#547782" font-size="9" letter-spacing="1.2">12 MS</text>
+    </g>
+
+    <path d="M35 94H475" stroke="#173b45" stroke-width="8" stroke-linecap="round" opacity="0.7"/>
+    <path d="M35 94H475" stroke="url(#rail)" stroke-width="2" stroke-linecap="round"/>
+    <g fill="#7dd3fc" opacity="0.74">
+      <path d="m102 90 7 4-7 4z"/>
+      <path d="m200 90 7 4-7 4z"/>
+      <path d="m298 90 7 4-7 4z"/>
+      <path d="m396 90 7 4-7 4z"/>
+    </g>
+
+    <!-- request -->
+    <g transform="translate(35 94)">
+      <circle r="20" fill="#0b2227" stroke="#43d9bd" stroke-width="1.5"/>
+      <path d="M-8 0H7M2-5l5 5-5 5" fill="none" stroke="#a7f3e5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <!-- gateway -->
+    <g transform="translate(145 94)">
+      <rect x="-20" y="-20" width="40" height="40" rx="11" fill="#0c2229" stroke="#43d9bd" stroke-width="1.5"/>
+      <path d="M-9-7h7v7h-7zM2 0h7v7H2zM2-7h7M-9 7h7" fill="none" stroke="#a7f3e5" stroke-width="1.6"/>
+    </g>
+    <!-- service -->
+    <g transform="translate(255 94)">
+      <rect x="-20" y="-20" width="40" height="40" rx="11" fill="#0d202c" stroke="#67c8ee" stroke-width="1.5"/>
+      <path d="M-9-8H9v6H-9zM-9 2H9v6H-9z" fill="none" stroke="#b9eaff" stroke-width="1.6"/>
+      <circle cx="5" cy="-5" r="1.5" fill="#43d9bd"/><circle cx="5" cy="5" r="1.5" fill="#43d9bd"/>
+    </g>
+    <!-- event -->
+    <g transform="translate(365 94)">
+      <rect x="-20" y="-20" width="40" height="40" rx="11" fill="#0d202c" stroke="#67c8ee" stroke-width="1.5"/>
+      <path d="M-10 5c4 0 4-10 8-10S2 5 6 5s4-10 8-10" fill="none" stroke="#b9eaff" stroke-width="1.7" stroke-linecap="round"/>
+    </g>
+    <!-- data -->
+    <g transform="translate(475 94)">
+      <circle r="20" fill="#0d202c" stroke="#67c8ee" stroke-width="1.5"/>
+      <ellipse cy="-7" rx="9" ry="4" fill="none" stroke="#b9eaff" stroke-width="1.5"/>
+      <path d="M-9-7V7c0 2 4 4 9 4s9-2 9-4V-7M-9 0c0 2 4 4 9 4s9-2 9-4" fill="none" stroke="#b9eaff" stroke-width="1.5"/>
+    </g>
+
+    <g fill="#789aa6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="700" text-anchor="middle" letter-spacing="1">
+      <text x="35" y="139">REQUEST</text>
+      <text x="145" y="139">GATEWAY</text>
+      <text x="255" y="139">SERVICE</text>
+      <text x="365" y="139">EVENT</text>
+      <text x="475" y="139">DATA</text>
+    </g>
+    <g fill="#355763" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8" text-anchor="middle">
+      <text x="35" y="157">01</text><text x="145" y="157">02</text><text x="255" y="157">03</text><text x="365" y="157">04</text><text x="475" y="157">05</text>
+    </g>
+  </g>
+
+  <path d="M1148 318h-18v18" fill="none" stroke="#43d9bd" stroke-width="2"/>
+  <text x="1121" y="337" fill="#42636e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8" text-anchor="end" letter-spacing="1.2">SYSTEMS / STABLE</text>
+</svg>
